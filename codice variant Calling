@@ -1,0 +1,19 @@
+## clone repository 
+
+git clone 
+
+## sym link so we do not change the repository itself
+
+cd datiesame/dati_vscode
+ls -l
+
+tar -xvzf nome_file tar.gz
+## li comprime direttante nella cartella 
+
+mkdir -p raw_data
+cd raw_data
+tar -xvzf data_rnaseq.tar.gz -C raw_data/ ## il comando -C vuole destinazione dei dati
+cd ..
+mkdir -p alignment
+cd alignment
+
